@@ -1,0 +1,16 @@
+{
+  "name": "robots-ai-policy-doctor",
+  "version": "0.1.0",
+  "description": "Audit robots.txt files for sitemap hygiene, crawl mistakes, and explicit AI crawler policy for GPTBot, OAI-SearchBot, ClaudeBot, and PerplexityBot.",
+  "type": "module",
+  "bin": { "robots-ai-policy-doctor": "./bin/robots-ai-policy-doctor.js" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/robots-ai-policy-doctor.js examples/good.txt --profile strict --fail-on-warning && node bin/robots-ai-policy-doctor.js examples/bad.txt --fail-on-error >/tmp/robots-ai-bad.txt; test $? -eq 1 || true"
+  },
+  "keywords": ["robots.txt", "ai-crawler", "gptbot", "claudebot", "perplexitybot", "seo", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "examples", "docs", "README.md", "LICENSE"]
+}

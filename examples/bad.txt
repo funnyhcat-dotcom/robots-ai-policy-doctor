@@ -1,0 +1,8 @@
+User-agent: GPTBot
+Allow: /
+Disallow: /
+
+User-agent: BadBot
+Disallow: private
+
+Sitemap: /sitemap.xml
